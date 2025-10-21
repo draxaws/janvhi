@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor Student
+rectangle CBS {
+  usecase UC1 as "Register"
+  usecase UC2 as "Login"
+  usecase UC3 as "Manage Profile"
+  usecase UC4 as "Add/Update/Remove Cycle"
+  usecase UC5 as "View Available Cycles"
+  usecase UC6 as "Borrow Cycle"
+  usecase UC7 as "Return Cycle"
+  usecase UC8 as "View History"
+  usecase UC9 as "Search Cycles"
+}
+Student --> UC1
+Student --> UC2
+Student --> UC3
+Student --> UC4
+Student --> UC5
+Student --> UC6
+Student --> UC7
+Student --> UC8
+Student --> UC9
+@enduml
