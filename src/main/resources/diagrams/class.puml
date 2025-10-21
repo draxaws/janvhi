@@ -1,0 +1,31 @@
+@startuml
+class Student {
+  - id: String
+  - name: String
+  - email: String
+  - phone: String
+  - passwordHash: String
+}
+
+class Cycle {
+  - id: String
+  - ownerId: String
+  - model: String
+  - description: String
+  - location: String
+  - available: boolean
+}
+
+class BorrowRecord {
+  - id: String
+  - cycleId: String
+  - borrowerId: String
+  - borrowedAt: LocalDateTime
+  - returnedAt: LocalDateTime
+  - status: String
+}
+
+Student "1" --> "*" Cycle : owns
+Student "1" --> "*" BorrowRecord : borrows
+Cycle   "1" --> "*" BorrowRecord : is borrowed in
+@enduml
